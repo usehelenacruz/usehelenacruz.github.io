@@ -1,0 +1,57 @@
+{
+  "loja": {
+    "whatsapp": "41991719956",
+    "instagram": "Usehelenacruz"
+  },
+  "aviso": "Catálogo em atualização: os modelos abaixo são ilustrativos. Chame no WhatsApp para ver as novidades disponíveis.",
+  "produtos": [
+    {
+      "id": "aurora",
+      "nome": "Rasteirinha Aurora",
+      "categoria": "rasteirinhas",
+      "preco": 59.9,
+      "precoAntigo": null,
+      "tamanhos": "34 ao 39",
+      "descricao": "Tiras finas com aplicação de strass. Leve para o dia a dia.",
+      "disponivel": true,
+      "novo": true,
+      "foto": ""
+    },
+    {
+      "id": "bella",
+      "nome": "Papete Bella",
+      "categoria": "papetes",
+      "preco": 89.9,
+      "precoAntigo": 109.9,
+      "tamanhos": "34 ao 39",
+      "descricao": "Solado anatômico e fivela ajustável.",
+      "disponivel": true,
+      "novo": false,
+      "foto": ""
+    },
+    {
+      "id": "lua-rose",
+      "nome": "Sandália Lua Rosé",
+      "categoria": "sandalias",
+      "preco": 119.9,
+      "precoAntigo": null,
+      "tamanhos": "34 ao 39",
+      "descricao": "Salto bloco baixo, tom rose gold.",
+      "disponivel": true,
+      "novo": false,
+      "foto": ""
+    },
+    {
+      "id": "perola",
+      "nome": "Rasteirinha Pérola",
+      "categoria": "rasteirinhas",
+      "preco": 64.9,
+      "precoAntigo": null,
+      "tamanhos": "34 ao 38",
+      "descricao": "Detalhe de pérolas no peito do pé.",
+      "disponivel": true,
+      "novo": false,
+      "foto": ""
+    }
+  ]
+}
