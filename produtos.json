@@ -3,55 +3,91 @@
     "whatsapp": "41991719956",
     "instagram": "Usehelenacruz"
   },
-  "aviso": "Catálogo em atualização: os modelos abaixo são ilustrativos. Chame no WhatsApp para ver as novidades disponíveis.",
+  "aviso": "",
   "produtos": [
     {
-      "id": "aurora",
-      "nome": "Rasteirinha Aurora",
+      "id": "aphrodite",
+      "nome": "Rasteira Aphrodite",
       "categoria": "rasteirinhas",
-      "preco": 59.9,
+      "preco": 79.99,
       "precoAntigo": null,
-      "tamanhos": "34 ao 39",
-      "descricao": "Tiras finas com aplicação de strass. Leve para o dia a dia.",
+      "tamanhos": "39",
+      "descricao": "Tiras com brilho e amarração na perna.",
       "disponivel": true,
       "novo": true,
-      "foto": ""
+      "foto": "img/rasteira-aphrodite.jpg"
     },
     {
-      "id": "bella",
-      "nome": "Papete Bella",
-      "categoria": "papetes",
-      "preco": 89.9,
-      "precoAntigo": 109.9,
-      "tamanhos": "34 ao 39",
-      "descricao": "Solado anatômico e fivela ajustável.",
-      "disponivel": true,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "id": "lua-rose",
-      "nome": "Sandália Lua Rosé",
+      "id": "divine-gold",
+      "nome": "Sandália Divine Gold",
       "categoria": "sandalias",
-      "preco": 119.9,
+      "preco": 79.99,
       "precoAntigo": null,
-      "tamanhos": "34 ao 39",
-      "descricao": "Salto bloco baixo, tom rose gold.",
+      "tamanhos": "35",
+      "descricao": "Tiras com pedrarias douradas e nó na frente.",
       "disponivel": true,
-      "novo": false,
-      "foto": ""
+      "novo": true,
+      "foto": "img/sandalia-divine-gold.jpg"
     },
     {
-      "id": "perola",
-      "nome": "Rasteirinha Pérola",
-      "categoria": "rasteirinhas",
-      "preco": 64.9,
+      "id": "aurora-gold",
+      "nome": "Papete Aurora Gold",
+      "categoria": "papetes",
+      "preco": 138.99,
       "precoAntigo": null,
-      "tamanhos": "34 ao 38",
-      "descricao": "Detalhe de pérolas no peito do pé.",
+      "tamanhos": "37, 38 e 39",
+      "descricao": "Tiras cruzadas com brilho, solado alto e confortável.",
       "disponivel": true,
-      "novo": false,
-      "foto": ""
+      "novo": true,
+      "foto": "img/papete-aurora-gold.jpg"
+    },
+    {
+      "id": "serena",
+      "nome": "Flat Serena",
+      "categoria": "rasteirinhas",
+      "preco": 127.99,
+      "precoAntigo": null,
+      "tamanhos": "38",
+      "descricao": "Tiras com brilho e laço, solado com strass na lateral.",
+      "disponivel": true,
+      "novo": true,
+      "foto": "img/flat-serena.jpg"
+    },
+    {
+      "id": "stella-crystal",
+      "nome": "Rasteira Stella Crystal",
+      "categoria": "rasteirinhas",
+      "preco": 79.99,
+      "precoAntigo": null,
+      "tamanhos": "35, 36 e 37",
+      "descricao": "Branca, com duas tiras cravejadas de cristais.",
+      "disponivel": true,
+      "novo": true,
+      "foto": "img/rasteira-stella-crystal.jpg"
+    },
+    {
+      "id": "amelie",
+      "nome": "Rasteira Amelie",
+      "categoria": "rasteirinhas",
+      "preco": 79.99,
+      "precoAntigo": null,
+      "tamanhos": "36, 37 e 39",
+      "descricao": "Tiras com brilho rose gold e nó delicado no peito do pé.",
+      "disponivel": true,
+      "novo": true,
+      "foto": "img/rasteira-amelie.jpg"
+    },
+    {
+      "id": "valentina-rose",
+      "nome": "Rasteira Valentina Rose",
+      "categoria": "rasteirinhas",
+      "preco": 79.99,
+      "precoAntigo": null,
+      "tamanhos": "35, 36, 37 e 39",
+      "descricao": "Tiras entrelaçadas com pedrarias rose e palmilha em tecido.",
+      "disponivel": true,
+      "novo": true,
+      "foto": "img/rasteira-valentina-rose.jpg"
     }
   ]
 }
